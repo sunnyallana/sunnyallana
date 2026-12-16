@@ -271,9 +271,6 @@ impl Developer for SunnyShabanAli {
   </picture>
 
   <br/><br/>
-
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=sunnyallana&bg_color=0d1117&color=a277ff&line=bb9af7&point=c9d1d9&area=true&area_color=a277ff&hide_border=true" width="95%" alt="Contribution graph"/>
   </a>
 
 </div>
