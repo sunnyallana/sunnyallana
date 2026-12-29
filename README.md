@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1025,30:6b21a8,70:a277ff,100:c4b5fd&height=230&section=header&text=Sunny%20Shaban%20Ali&fontSize=62&fontColor=f5f3ff&animation=fadeIn&fontAlignY=32&desc=Software%20Engineer%20%E2%80%A2%20Rustacean%20%F0%9F%A6%80%20%E2%80%A2%20Quantum%20Explorer%20%E2%9A%9B%EF%B8%8F&descSize=18&descAlignY=52" width="100%" alt="header"/>
 
 <a href="https://github.com/sunnyallana">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A277FF&center=true&vCenter=true&repeat=true&width=720&height=60&lines=BSCS+Senior+%40+FAST+NUCES%2C+Karachi;Rust+%E2%80%A2+C%2FC%2B%2B+%E2%80%A2+Python+%E2%80%A2+Next.js+%E2%80%A2+MERN+Stack;Quantum+Computing+%E2%80%A2+Computer+Vision+%E2%80%A2+Cybersecurity;25%2B+Certifications+%E2%80%A2+Open+Source+Contributor;I+use+Arch+btw+%F0%9F%90%A7" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A277FF&center=true&vCenter=true&repeat=true&width=720&height=60&lines=BSCS+%40+FAST+NUCES%2C+Karachi;Rust+%E2%80%A2+C%2FC%2B%2B+%E2%80%A2+Python+%E2%80%A2+Next.js+%E2%80%A2+MERN+Stack;Quantum+Computing+%E2%80%A2+Computer+Vision+%E2%80%A2+Cybersecurity;25%2B+Certifications+%E2%80%A2+Open+Source+Contributor;I+use+Arch+btw+%F0%9F%90%A7" alt="Typing SVG" />
 </a>
 
 <br/>
